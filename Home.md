@@ -14,9 +14,9 @@ American Sign Language Interpreter
 #### Resources for the Flask server
 * [API](#) - API for the different routes on the server.
 #### Other resources
-* [Android App UI](https://github.com/AhmedAKhan/Capstone/blob/TangoClientTraining/docs/TangoClient/Training%20UI%20Flow.png) - User Interface flow diagram for the Android app.
+* [Android App UI](https://github.com/AhmedAKhan/Capstone/blob/master/docs/TangoClient/Training%20UI%20Flow.png) - User Interface flow diagram for the Android app.
 * [Research Papers](#) - Papers on past work done on sign language recognition.
-* [Pertt Chart](https://github.com/AhmedAKhan/Capstone/blob/dev/docs/other/Pertt%20Chart%20Capstone.xml) - Pertt chart for milestones planned for the project.
+* [Pertt Chart](https://github.com/AhmedAKhan/Capstone/blob/master/docs/other/Pertt%20Chart%20Capstone.xml) - Pertt chart for milestones planned for the project.
 **NOTE:** Pertt Chart has to be opened using [Draw IO](https://www.draw.io/)
 
 
